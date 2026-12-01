@@ -1,7 +1,7 @@
 {
   "latest_version": "1.1.0",
   "minimum_version": "1.0.0",
-  "download": "https://github.com/AMSBrazil/AMS-EyeTracker-Releases/releases/download/v1.1_beta/ams-install.exe",
+  "download": "https://github.com/AMSBrazil/AMS-EyeTracker-Releases/releases/download/v1.2_beta/ams-install.exe",
   "mandatory": false,
-  "message": "v1.1.0: Pupil diameter in mm, oculomotor events and automatic removal of raw files"
+  "message": "v1.2.0: Redesigned processing architecture for faster processing, improved responsiveness, and greater stability. Real-time data access via LSL (MATLAB/Python integration). Full installation required; no patch available."
 }
